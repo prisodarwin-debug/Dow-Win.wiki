@@ -1,4 +1,5 @@
 ```mermaid
+
 graph TD
     A[Début] --> B{Utilisateur connecté?}
     B -->|Oui| C[Afficher dashboard]
